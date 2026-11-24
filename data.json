@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-23 07:27 UTC",
+  "generated_utc": "2026-11-24 09:11 UTC",
   "period": {
     "from": "2026-11-21",
     "to": "2026-11-21"
@@ -12,7 +12,7 @@
     "signals": {
       "thermal": true,
       "hot_trains": 5,
-      "frp_sum": 3989.6,
+      "frp_sum": 4342.5,
       "lng_loadings": null,
       "liquid_loadings": null,
       "sulphur_loadings": null,
@@ -31,7 +31,7 @@
       ]
     },
     "caveats": [
-      "AIS collected no vessels at all — its figures are unknown, not zero. The verdict below rests on imagery.",
+      "No AIS for the period — the verdict rests on imagery alone",
       "Vessel at a dry cargo berth (QUAY-E, QUAY-NE) and the laydown area is filling (Laydown yard) — together that reads as equipment arriving."
     ]
   },
@@ -62,10 +62,9 @@
       "mtpa": 12.8,
       "known_status": "",
       "status": "PRODUCING",
-      "confidence": "low",
+      "confidence": "medium",
       "evidence": [
-        "VIIRS thermal hits: 38",
-        "NOTE: not one LNG loading across the complex in 7 d. The heat may be repair or purge flaring, not liquefaction"
+        "VIIRS thermal hits: 48"
       ],
       "hot_pixels": 0,
       "dnbr": 0.016,
@@ -78,11 +77,10 @@
       "mtpa": 12.8,
       "known_status": "",
       "status": "PRODUCING",
-      "confidence": "low",
+      "confidence": "high",
       "evidence": [
         "hot SWIR pixels: 746",
-        "VIIRS thermal hits: 61",
-        "NOTE: not one LNG loading across the complex in 7 d. The heat may be repair or purge flaring, not liquefaction"
+        "VIIRS thermal hits: 63"
       ],
       "hot_pixels": 746,
       "dnbr": 0.003,
@@ -95,11 +93,10 @@
       "mtpa": 12.8,
       "known_status": "",
       "status": "PRODUCING",
-      "confidence": "low",
+      "confidence": "high",
       "evidence": [
         "hot SWIR pixels: 125",
-        "VIIRS thermal hits: 94",
-        "NOTE: not one LNG loading across the complex in 7 d. The heat may be repair or purge flaring, not liquefaction"
+        "VIIRS thermal hits: 101"
       ],
       "hot_pixels": 125,
       "dnbr": 0.007,
@@ -112,11 +109,10 @@
       "mtpa": 12.8,
       "known_status": "",
       "status": "PRODUCING",
-      "confidence": "low",
+      "confidence": "high",
       "evidence": [
         "hot SWIR pixels: 483",
-        "VIIRS thermal hits: 74",
-        "NOTE: not one LNG loading across the complex in 7 d. The heat may be repair or purge flaring, not liquefaction"
+        "VIIRS thermal hits: 72"
       ],
       "hot_pixels": 483,
       "dnbr": 0.006,
@@ -129,11 +125,10 @@
       "mtpa": 12.8,
       "known_status": "",
       "status": "PRODUCING",
-      "confidence": "low",
+      "confidence": "high",
       "evidence": [
         "hot SWIR pixels: 1073",
-        "VIIRS thermal hits: 101",
-        "NOTE: not one LNG loading across the complex in 7 d. The heat may be repair or purge flaring, not liquefaction"
+        "VIIRS thermal hits: 97"
       ],
       "hot_pixels": 1073,
       "dnbr": 0.002,
@@ -560,20 +555,14 @@
     ],
     [
       "2026-11-23",
+      352.9
+    ],
+    [
+      "2026-11-24",
       null
     ]
   ],
-  "shipping": {
-    "lng_loadings": 0,
-    "liquid_loadings": 0,
-    "sulphur_loadings": 0,
-    "drycargo_calls": 0,
-    "project_cargo_calls": 0,
-    "export_pct_of_norm": 0.0,
-    "norm_cargoes": 24.0,
-    "dredgers": 0,
-    "tugs": 0
-  },
+  "shipping": {},
   "heat": {
     "ai": {
       "enabled": true,
@@ -582,80 +571,86 @@
           "object": "QUAY-E",
           "kind": "berth",
           "code": "vessel (1720 m2 of bright deck)",
-          "ai": null,
-          "error": "ни один поставщик не ответил",
-          "tried": [
-            "gemini: Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. ",
-            "grok: нет ключа XAI_API_KEY",
-            "claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low "
-          ]
+          "ai": "no vessel",
+          "ai_confidence": null,
+          "ai_note": "",
+          "provider": "claude",
+          "agree": null,
+          "ai_direction": null,
+          "ai_direction_clues": []
         },
         {
           "object": "QUAY-NE",
           "kind": "berth",
           "code": "vessel (1882 m2 of bright deck)",
-          "ai": null,
-          "error": "ни один поставщик не ответил",
-          "tried": [
-            "gemini: Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. ",
-            "grok: нет ключа XAI_API_KEY",
-            "claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low "
-          ]
+          "ai": "no vessel",
+          "ai_confidence": "medium",
+          "ai_note": "The jetty arms and trestle are visible, but no hull or superstructure is at the quay; the bright streak at upper left looks more like a wake or glint than a moo",
+          "provider": "claude",
+          "agree": false,
+          "ai_direction": "unknown",
+          "ai_direction_clues": []
         },
         {
           "object": "JET-1",
           "kind": "berth",
           "code": "no vessel",
-          "ai": null,
-          "error": "ни один поставщик не ответил",
-          "tried": [
-            "gemini: Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. ",
-            "grok: нет ключа XAI_API_KEY",
-            "claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low "
+          "ai": "vessel: unclear, direction unknown",
+          "ai_confidence": "low",
+          "ai_note": "A pale vessel edge is visible only at the right edge of the lower jetty, partly cropped, so its type and berth position are unclear; the upper jetty appears emp",
+          "provider": "claude",
+          "agree": false,
+          "ai_direction": "unknown",
+          "ai_direction_clues": [
+            "no fixed ship loader or conveyor visible on the quay",
+            "no yellow sulphur stockpiles visible",
+            "no derricks or laid-out modules visible"
           ]
         },
         {
           "object": "JET-2",
           "kind": "berth",
           "code": "no vessel",
-          "ai": null,
-          "error": "ни один поставщик не ответил",
-          "tried": [
-            "gemini: Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. ",
-            "grok: нет ключа XAI_API_KEY",
-            "claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low "
-          ]
+          "ai": "no vessel",
+          "ai_confidence": "medium",
+          "ai_note": "Two jetties extend south from a curved breakwater over dark water, with dotted pile or dolphin lines along their sides, but no hull or superstructure is visible",
+          "provider": "claude",
+          "agree": true,
+          "ai_direction": "unknown",
+          "ai_direction_clues": []
         },
         {
           "object": "JET-3",
           "kind": "berth",
           "code": "no vessel",
-          "ai": null,
-          "error": "ни один поставщик не ответил",
-          "tried": [
-            "gemini: Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. ",
-            "grok: нет ключа XAI_API_KEY",
-            "claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low "
-          ]
+          "ai": "no vessel",
+          "ai_confidence": "medium",
+          "ai_note": "The image shows only the bright concrete trestle and two finger piers over dark water, with no ship hull or superstructure visible.",
+          "provider": "claude",
+          "agree": true,
+          "ai_direction": "unknown",
+          "ai_direction_clues": []
         },
         {
           "object": "JET-W",
           "kind": "berth",
           "code": "no vessel",
-          "ai": null,
-          "error": "ни один поставщик не ответил",
-          "tried": [
-            "gemini: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-            "grok: нет ключа XAI_API_KEY",
-            "claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low "
-          ]
+          "ai": "no vessel",
+          "ai_confidence": "medium",
+          "ai_note": "The image shows only curved and angled causeway or quay structures over dark water, with no hull, superstructure, or moored vessel visible.",
+          "provider": "claude",
+          "agree": true,
+          "ai_direction": "unknown",
+          "ai_direction_clues": []
         }
       ],
       "calls": 6,
-      "providers": [],
-      "agreed": 0,
-      "disputed": 0,
-      "note": "проверено объектов: 6, совпало 0, разошлось 0"
+      "providers": [
+        "claude"
+      ],
+      "agreed": 3,
+      "disputed": 2,
+      "note": "проверено объектов: 6, совпало 3, разошлось 2"
     },
     "index": 4.2,
     "level": {
@@ -694,7 +689,7 @@
     "note": "all components available"
   },
   "intel": {
-    "collected": "2026-11-23 07:23 UTC",
+    "collected": "2026-11-24 09:07 UTC",
     "news_count": 0,
     "tone": null,
     "volume": [],
@@ -1042,14 +1037,6 @@
         ],
         "backlog": [
           {
-            "end": "2024-09-27",
-            "val": 13700000000,
-            "frame": "CY2024Q3I",
-            "form": "10-K",
-            "fy": 2024,
-            "fp": "FY"
-          },
-          {
             "end": "2024-12-27",
             "val": 14600000000,
             "frame": "CY2024Q4I",
@@ -1104,18 +1091,26 @@
             "form": "10-Q",
             "fy": 2026,
             "fp": "Q3"
+          },
+          {
+            "end": "2026-10-02",
+            "val": 22300000000,
+            "frame": "CY2026Q3I",
+            "form": "10-K",
+            "fy": 2026,
+            "fp": "FY"
           }
         ],
         "latest_filing": {
-          "form": "8-K",
-          "date": "2026-11-16"
+          "form": "10-K",
+          "date": "2026-11-23"
         },
         "error": null,
         "revenue_tag": "RevenueFromContractWithCustomerIncludingAssessedTax",
         "revenue_change_pct": 34.5,
         "revenue_compared_to": "CY2025Q2",
-        "backlog_change_pct": 46.1,
-        "backlog_compared_to": "CY2025Q2I"
+        "backlog_change_pct": 42.0,
+        "backlog_compared_to": "CY2025Q3I"
       },
       {
         "name": "Baker Hughes",
@@ -1441,7 +1436,7 @@
       }
     ],
     "note": "Filings are available only for companies listed in the US. Technip Energies, Saipem, Chiyoda, JGC and others are not covered here. QatarEnergy is state-owned and publishes no full accounts.",
-    "collected": "2026-11-23 07:23 UTC"
+    "collected": "2026-11-24 09:08 UTC"
   },
   "areas": {
     "ras-laffan": {
@@ -1455,12 +1450,12 @@
         25.97
       ],
       "date": "2026-11-21",
-      "age_days": 2,
+      "age_days": 3,
       "cloud": 0.1,
       "prev_date": "2026-11-14",
       "newer_cloudy": [],
       "typical_gap_days": 7,
-      "next_pass_estimate": "2026-11-27",
+      "next_pass_estimate": "2026-11-28",
       "count": 0,
       "large_count": 0,
       "fixed_count": 0,
@@ -1481,20 +1476,20 @@
         56.8,
         26.95
       ],
-      "date": "2026-11-18",
-      "age_days": 5,
-      "cloud": 8.7,
-      "prev_date": "2026-11-15",
+      "date": "2026-11-23",
+      "age_days": 1,
+      "cloud": 1.1,
+      "prev_date": "2026-11-18",
       "newer_cloudy": [],
-      "typical_gap_days": 2,
-      "next_pass_estimate": "2026-11-24",
-      "count": 6,
-      "large_count": 6,
+      "typical_gap_days": 3,
+      "next_pass_estimate": "2026-11-26",
+      "count": 1,
+      "large_count": 1,
       "fixed_count": 0,
-      "raw_count": 6,
+      "raw_count": 1,
       "px_size_m": 32.4,
       "reliable_min_len_m": 130,
-      "image": "data\\chips\\area_hormuz_2026-11-18_web.jpg",
+      "image": "data\\chips\\area_hormuz_2026-11-23_web.jpg",
       "error": null,
       "warning": null
     },
@@ -1509,7 +1504,7 @@
         12.95
       ],
       "date": "2026-11-20",
-      "age_days": 3,
+      "age_days": 4,
       "cloud": 4.6,
       "prev_date": "2026-11-17",
       "newer_cloudy": [],

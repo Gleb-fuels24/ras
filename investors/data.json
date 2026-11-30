@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-27 06:27 UTC",
+  "generated_utc": "2026-11-30 12:35 UTC",
   "period": {
     "from": "2026-11-24",
     "to": "2026-11-24"
@@ -12,7 +12,7 @@
     "signals": {
       "thermal": true,
       "hot_trains": 6,
-      "frp_sum": 4731.9,
+      "frp_sum": 4910.3,
       "lng_loadings": null,
       "liquid_loadings": null,
       "sulphur_loadings": null,
@@ -93,7 +93,7 @@
       "confidence": "high",
       "evidence": [
         "hot SWIR pixels: 174",
-        "VIIRS thermal hits: 108"
+        "VIIRS thermal hits: 104"
       ],
       "hot_pixels": 174,
       "dnbr": -0.026,
@@ -108,7 +108,7 @@
       "status": "PRODUCING",
       "confidence": "medium",
       "evidence": [
-        "VIIRS thermal hits: 74"
+        "VIIRS thermal hits: 77"
       ],
       "hot_pixels": 0,
       "dnbr": -0.177,
@@ -124,7 +124,7 @@
       "confidence": "high",
       "evidence": [
         "hot SWIR pixels: 485",
-        "VIIRS thermal hits: 99"
+        "VIIRS thermal hits: 97"
       ],
       "hot_pixels": 485,
       "dnbr": -0.117,
@@ -560,6 +560,18 @@
     ],
     [
       "2026-11-27",
+      45.5
+    ],
+    [
+      "2026-11-28",
+      92.2
+    ],
+    [
+      "2026-11-29",
+      40.7
+    ],
+    [
+      "2026-11-30",
       null
     ]
   ],
@@ -572,21 +584,21 @@
           "object": "QUAY-E",
           "kind": "berth",
           "code": "vessel (1720 m2 of bright deck)",
-          "ai": null,
-          "error": "ни один поставщик не ответил",
-          "tried": [
-            "gemini: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-            "grok: нет ключа XAI_API_KEY",
-            "claude: пустой ответ"
-          ]
+          "ai": "no vessel",
+          "ai_confidence": null,
+          "ai_note": "",
+          "provider": "claude",
+          "agree": null,
+          "ai_direction": null,
+          "ai_direction_clues": []
         },
         {
           "object": "JET-1",
           "kind": "berth",
           "code": "no vessel",
           "ai": "no vessel",
-          "ai_confidence": "low",
-          "ai_note": "The central pier and the causeways show no clear hull or superstructure; only a bright, ambiguous object at the bottom-right edge could be a vessel, and it is c",
+          "ai_confidence": "medium",
+          "ai_note": "The diagonal jetty shows no hull or superstructure alongside it, only small fender or dolphin marks along its edges; a bright object at the lower right lies out",
           "provider": "claude",
           "agree": true,
           "ai_direction": "unknown",
@@ -597,8 +609,8 @@
           "kind": "berth",
           "code": "no vessel",
           "ai": "no vessel",
-          "ai_confidence": "medium",
-          "ai_note": "Two jetties extend south from the curved quay into dark water, with no hull, superstructure, or ship shape visible between or beside them; the dotted lines alon",
+          "ai_confidence": "high",
+          "ai_note": "Two jetty arms extend from a curved quay into dark water, with no hull, superstructure, or ship-shaped object visible alongside either arm.",
           "provider": "claude",
           "agree": true,
           "ai_direction": "unknown",
@@ -610,7 +622,7 @@
           "code": "no vessel",
           "ai": "no vessel",
           "ai_confidence": "medium",
-          "ai_note": "Only bright linear jetty or causeway structures with dotted mooring or fender lines are visible against dark water; no hull or superstructure is discernible.",
+          "ai_note": "Only the lit edges of a diagonal jetty and two finger piers over dark water are visible, with no ship hull, superstructure, or cargo equipment.",
           "provider": "claude",
           "agree": true,
           "ai_direction": "unknown",
@@ -620,12 +632,12 @@
           "object": "JET-W",
           "kind": "berth",
           "code": "no vessel",
-          "ai": "no vessel",
-          "ai_confidence": null,
-          "ai_note": "",
+          "ai": "vessel: unclear, direction unknown",
+          "ai_confidence": "medium",
+          "ai_note": "A white elongated hull sits alongside the jetty's end at bottom centre-right, but at this resolution its type is unclear and no loader, stockpile, or cargo modu",
           "provider": "claude",
-          "agree": null,
-          "ai_direction": null,
+          "agree": false,
+          "ai_direction": "unknown",
           "ai_direction_clues": []
         },
         {
@@ -646,8 +658,8 @@
         "claude"
       ],
       "agreed": 3,
-      "disputed": 0,
-      "note": "проверено объектов: 6, совпало 3, разошлось 0"
+      "disputed": 1,
+      "note": "проверено объектов: 6, совпало 3, разошлось 1"
     },
     "index": 40.0,
     "level": {
@@ -686,7 +698,7 @@
     "note": "all components available"
   },
   "intel": {
-    "collected": "2026-11-27 06:20 UTC",
+    "collected": "2026-11-30 12:33 UTC",
     "news_count": 0,
     "tone": null,
     "volume": [],
@@ -1433,7 +1445,7 @@
       }
     ],
     "note": "Filings are available only for companies listed in the US. Technip Energies, Saipem, Chiyoda, JGC and others are not covered here. QatarEnergy is state-owned and publishes no full accounts.",
-    "collected": "2026-11-27 06:20 UTC"
+    "collected": "2026-11-30 12:33 UTC"
   },
   "areas": {
     "ras-laffan": {
@@ -1447,12 +1459,17 @@
         25.97
       ],
       "date": "2026-11-24",
-      "age_days": 3,
+      "age_days": 6,
       "cloud": 5.1,
       "prev_date": "2026-11-21",
-      "newer_cloudy": [],
-      "typical_gap_days": 5,
-      "next_pass_estimate": "2026-11-29",
+      "newer_cloudy": [
+        {
+          "date": "2026-11-29",
+          "cloud": 35.6
+        }
+      ],
+      "typical_gap_days": 3,
+      "next_pass_estimate": "2026-12-03",
       "count": 1,
       "large_count": 0,
       "fixed_count": 0,
@@ -1473,20 +1490,20 @@
         56.8,
         26.95
       ],
-      "date": "2026-11-23",
-      "age_days": 4,
-      "cloud": 1.1,
-      "prev_date": "2026-11-18",
+      "date": "2026-11-28",
+      "age_days": 2,
+      "cloud": 2.0,
+      "prev_date": "2026-11-23",
       "newer_cloudy": [],
-      "typical_gap_days": 3,
-      "next_pass_estimate": "2026-11-29",
-      "count": 1,
-      "large_count": 1,
+      "typical_gap_days": 5,
+      "next_pass_estimate": "2026-12-03",
+      "count": 10,
+      "large_count": 10,
       "fixed_count": 0,
-      "raw_count": 1,
+      "raw_count": 10,
       "px_size_m": 32.4,
       "reliable_min_len_m": 130,
-      "image": "data\\chips\\area_hormuz_2026-11-23_web.jpg",
+      "image": null,
       "error": null,
       "warning": null
     },
@@ -1500,25 +1517,20 @@
         43.7,
         12.95
       ],
-      "date": "2026-11-20",
-      "age_days": 7,
-      "cloud": 4.6,
-      "prev_date": "2026-11-17",
-      "newer_cloudy": [
-        {
-          "date": "2026-11-25",
-          "cloud": 26.5
-        }
-      ],
-      "typical_gap_days": 2,
-      "next_pass_estimate": "2026-11-28",
-      "count": 19,
-      "large_count": 19,
+      "date": "2026-11-27",
+      "age_days": 3,
+      "cloud": 1.0,
+      "prev_date": "2026-11-20",
+      "newer_cloudy": [],
+      "typical_gap_days": 5,
+      "next_pass_estimate": "2026-12-03",
+      "count": 34,
+      "large_count": 34,
       "fixed_count": 0,
-      "raw_count": 19,
+      "raw_count": 34,
       "px_size_m": 32.4,
       "reliable_min_len_m": 130,
-      "image": "data\\chips\\area_bab-el-mandeb_2026-11-20_web.jpg",
+      "image": "data\\chips\\area_bab-el-mandeb_2026-11-27_web.jpg",
       "error": null,
       "warning": null
     }

@@ -1,5 +1,5 @@
 {
- "built": "2026-12-01 08:18 UTC",
+ "built": "2026-12-01 08:24 UTC",
  "progress": {
   "ok": true,
   "passes": [
@@ -324,61 +324,61 @@
     "name": "TERRACE",
     "label": "Main terrace — former mill platform",
     "series": [
-     54.3,
-     56.2,
+     54.8,
+     56.3,
      53.3,
-     45.9,
-     49.9,
-     47.3
+     47.2,
+     51.8,
+     52.4
     ],
     "new_px": 2339,
     "area_m2": 8864,
-    "delta": -7.0
+    "delta": -2.4
    },
    {
     "name": "EAST",
     "label": "East arm — wharf and laydown",
     "series": [
-     24.9,
+     25.4,
      26.4,
      22.2,
-     19.6,
-     23.2,
-     22.3
+     19.8,
+     24.8,
+     24.7
     ],
     "new_px": 378,
     "area_m2": 1432,
-    "delta": -2.6
+    "delta": -0.7
    },
    {
     "name": "SOUTH",
     "label": "South yard",
     "series": [
-     65.2,
+     67.2,
      70.5,
-     71.9,
-     59.9,
-     67.5,
-     66.1
+     71.8,
+     61.7,
+     67.6,
+     70.3
     ],
     "new_px": 1281,
     "area_m2": 4855,
-    "delta": 0.9
+    "delta": 3.1
    },
    {
     "name": "SHORE",
     "label": "South-west shore and dock",
     "series": [
-     62.4,
-     59.4,
+     62.2,
+     59.2,
      59.6,
      52.7,
      55.8,
-     52.0
+     53.2
     ],
     "new_px": 345,
     "area_m2": 1307,
-    "delta": -10.4
+    "delta": -9.0
    }
   ],
   "total_new_m2": 16458,
